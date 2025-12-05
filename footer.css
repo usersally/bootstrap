@@ -1,0 +1,26 @@
+
+.footer{
+    background-color: rgb(98, 88, 88);
+    color:antiquewhite;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    margin-bottom:5px;
+}
+.ftr{
+    text-decoration: underline;
+    font-style: italic;
+    color: antiquewhite;
+    margin-bottom: 30px;
+}
+a{
+    color:rgb(47, 41, 30);
+    text-decoration: none;
+
+
+}
+a:hover{
+    color: burlywood;
+}

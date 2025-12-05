@@ -1,0 +1,18 @@
+
+.hero h1{
+    font-family:"Playfair Display" serif;
+    
+}
+.subtitle{
+    font-style: italic;
+    background-color: rgb(98, 88, 88);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    border-radius:30px;
+    width:300px;
+}
+
+
+

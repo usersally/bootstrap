@@ -1,0 +1,78 @@
+.first{
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/046/907/859/small_2x/top-view-of-a-cup-with-heart-shaped-latte-art-surrounded-by-scattered-coffee-beans-on-a-dark-surface-photo.jpeg');
+    background-size: cover;        
+    background-position: center;  
+    height: 90vh;                 
+    position: relative;
+    color: rgba(255, 255, 255, 1);
+    overflow-x: hidden;
+ 
+}
+.text{
+  font-family: "Playfair Display" sans-serif;
+  margin-left: 50px;
+  margin-top: 17%;
+  text-transform: capitalize;
+  font-size: larger;
+  width: 300px;
+}
+.head{
+  width:700px;
+  margin-left: 100px;
+  color: rgb(247, 236, 223);
+  background-color: antiquewhite;
+}
+
+#welcome{
+  text-decoration: underline;
+  font-style: italic;
+}
+
+.navigation{
+    display: flex;
+    gap: 50px ;
+    justify-content: right;
+    align-items: center;
+    color:rgba(255, 255, 255, 1) ;
+    background-color: antiquewhite;
+    width: auto;
+    text-decoration: none;
+
+}
+.navigation > li:hover,
+.navigation > li .active {
+  color: rgba(255, 255, 255, 1);
+}
+.btn-outline-success{
+  background-color: #333;
+  color: antiquewhite;
+  cursor: pointer;
+}
+.btn-outline-success:hover{
+  color: #333;
+  background-color:antiquewhite;
+}
+
+.cofee{
+    width: auto;
+    height: 1000px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  color: rgba(255, 255, 255, 1);
+}
+.head{
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: bolder;
+}
+
+
